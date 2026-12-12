@@ -37,15 +37,15 @@
 
 <p align="center">
 
-<a href="https://leetcode.com/YOUR_LEETCODE/">
+<a href="https://leetcode.com/u/dSabarish/">
 <img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black"/>
 </a>
 
-<a href="https://www.hackerrank.com/YOUR_HACKERRANK">
+<a href="https://www.hackerrank.com/profile/sabarishd2006">
 <img src="https://img.shields.io/badge/HackerRank-2EC866?style=for-the-badge&logo=hackerrank&logoColor=white"/>
 </a>
 
-<a href="https://www.codechef.com/users/YOUR_CODECHEF">
+<a href="https://www.codechef.com/users/zesty_sheep_47">
 <img src="https://img.shields.io/badge/CodeChef-5B4638?style=for-the-badge&logo=codechef&logoColor=white"/>
 </a>
 
@@ -55,9 +55,9 @@
 
 | Project | Description |
 |---------|-------------|
-| 🍔 Sabarish Foods Tracker | Restaurant Management App |
-| 📊 Algorithm Visualizer | DSA Visualization |
-| ⚖️ KYC Legal Assistant | AI Legal Assistant |
+|  Civic Issue Reporting App | Issue Management App |
+|  Algorithm Visualizer | DSA Visualization |
+|  git MCP | AI MCP Assistant |
 | 🌐 Portfolio Website | Personal Portfolio |
 
 # 🌐 Connect with Me
@@ -68,12 +68,15 @@
 <img src="https://skillicons.dev/icons?i=github"/>
 </a>
 
-<a href="https://linkedin.com/in/YOUR_LINKEDIN">
+<a href="https://www.linkedin.com/in/sabarish-d-9a176235b/">
 <img src="https://skillicons.dev/icons?i=linkedin"/>
 </a>
 
-<a href="mailto:YOUR_EMAIL">
+<a href="mailto:sabarishd2006@gmail.com">
 <img src="https://skillicons.dev/icons?i=gmail"/>
+</a>
+<a href="https://leetcode.com/u/dSabarish/">
+<img src="https://skillicons.dev/icons?i=leetcode"/>
 </a>
 
 </p>
